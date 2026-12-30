@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Signal Weave</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header class="split"><h2>⠿ Signal Weave</h2><button id="download">Save matrix ↓</button></header><main>
+<section><small>SYNTHETIC EEG / 08 CHANNELS</small><h1>See the links.</h1><p>Every square compares a pair of channels. A louder sensor can outweigh a meaningful connection.</p>
+<label>Signal relationship<select id="coupling"><option value="1">Moving together</option><option value="-1">Opposite phases</option><option value="0">Independent</option></select></label>
+<button class="primary" id="mode">Normalize channels</button><p class="key">Cool colors show negative values. Warm colors show positive values.</p></section>
+<aside><div class="split"><b id="title"></b><small id="span"></small></div><div id="grid"></div></aside></main>
+<footer>Covariance and correlation are descriptive statistics. The example contains no patient data.</footer>
+</body></html>

@@ -1,0 +1,17 @@
+{
+  "name": "winter-signal-weave",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Compare how eight channels move together and inspect which relationships survive a change in recording gain.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/signal-weave/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/signal-weave/engine.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py signal-weave"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
